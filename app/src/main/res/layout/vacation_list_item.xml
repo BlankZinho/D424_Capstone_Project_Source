@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <!-- Vacation Title -->
+    <TextView
+        android:id="@+id/vacationTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Trip to France"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Destination -->
+    <TextView
+        android:id="@+id/vacationDestination"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Destination: France"
+        android:textSize="16sp"
+        android:textColor="@android:color/darker_gray"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toBottomOf="@id/vacationTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Excursion Header -->
+    <TextView
+        android:id="@+id/excursionHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Excursions:"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/vacationDestination"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Excursion List -->
+    <TextView
+        android:id="@+id/excursionList"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="• Eiffel Tower\n• Wine Tasting\n• Louvre Museum"
+        android:textSize="15sp"
+        android:layout_marginTop="4dp"
+        android:textColor="@android:color/black"
+        app:layout_constraintTop_toBottomOf="@id/excursionHeader"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

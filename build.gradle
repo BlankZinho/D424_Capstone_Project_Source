@@ -1,0 +1,6 @@
+// Top-level build file for vacation_organizer project
+
+plugins {
+    // No global plugins needed here for now
+}
+
